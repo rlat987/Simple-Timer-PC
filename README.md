@@ -1,6 +1,6 @@
 # Simple-Timer-PC
 
-Copyright (c) 2026 [Twoje Imię/Nazwisko lub Pseudonim]. All rights reserved.
+Copyright (c) 2026 [P1g]. All rights reserved.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files, to use the software
